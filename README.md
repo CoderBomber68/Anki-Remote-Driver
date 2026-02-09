@@ -24,7 +24,8 @@ Control Anki flashcard reviews with a wireless remote, touchpad, or presentation
    - Tools → Add-ons → Get Add-ons
    - Or manually install the `hidapi` package
 
-2. **Install this add-on** from AnkiWeb or manually
+2. **Install this add-on** from AnkiWeb or manually:
+   - https://ankiweb.net/shared/info/306050281?cb=1770654300015
 
 3. **macOS users**: Grant Input Monitoring permission:
    - System Settings → Privacy & Security → Input Monitoring

@@ -1,11 +1,8 @@
 {
     "name": "Remote Driver",
     "package": "remote_driver",
-    "ankiweb_id": "",
-    "author": "Oskar Gryglewski",
-    "version": "1.0.0",
-    "homepage": "",
     "conflicts": [],
+    "mod": 0,
     "min_point_version": 50,
     "max_point_version": 0
-}
+  }
