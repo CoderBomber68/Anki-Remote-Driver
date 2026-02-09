@@ -1,0 +1,22 @@
+{
+    "vendor_id": 3589,
+    "product_id": 2560,
+    "use_hid": true,
+    "hid_scan_mode": false,
+    "use_udp": false,
+    "udp_host": "0.0.0.0",
+    "udp_port": 50505,
+    "use_keyboard": false,
+    "key_actions": {},
+    "seq_flip": [6, 7, 239, 3, 160, 6],
+    "seq_again": [6, 7, 244, 3, 208, 10],
+    "seq_hard": [6, 7, 70, 2, 0, 10],
+    "seq_good": [6, 7, 244, 3, 200, 3],
+    "seq_easy": [6, 7, 158, 4, 0, 10],
+    "use_gestures": true,
+    "gesture_threshold": 300,
+    "gesture_timeout": 0.5,
+    "debug": false,
+    "clear_log_on_start": false,
+    "device_path": null
+}
